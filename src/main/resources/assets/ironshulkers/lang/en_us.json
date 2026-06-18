@@ -1,0 +1,13 @@
+{
+  "itemGroup.ironshulkers": "Example Mod Tab",
+  "block.ironshulkers.example_block": "Example Block",
+  "item.ironshulkers.example_item": "Example Item",
+
+  "ironshulkers.configuration.title": "Iron Shulkers Configs",
+  "ironshulkers.configuration.section.ironshulkers.common.toml": "Iron Shulkers Configs",
+  "ironshulkers.configuration.section.ironshulkers.common.toml.title": "Iron Shulkers Configs",
+  "ironshulkers.configuration.items": "Item List",
+  "ironshulkers.configuration.logDirtBlock": "Log Dirt Block",
+  "ironshulkers.configuration.magicNumberIntroduction": "Magic Number Text",
+  "ironshulkers.configuration.magicNumber": "Magic Number"
+}
